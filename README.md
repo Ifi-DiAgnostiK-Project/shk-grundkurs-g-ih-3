@@ -57,7 +57,7 @@ Elektrotechnik und deren Sicherheitsmaßnahmen
 ![Hochspannungswarnung](assets/images/warning_sign_current.jpg) <!-- style="width: 550px" -->
 </div>
 <div class="flex-child">
-![Schaltkasten](assets/images/fuses.jpg) <!-- style="width: 550px" -->
+![Mehrere elektrische Sicherungen, darunter eine große 315-Ampere-Sicherung, liegen auf einer reflektierenden Fläche vor schwarzem Hintergrund.](assets/images/fuses.jpg "Elektrische Sicherungen in verschiedenen Größen. Bild von [Foto-Rabe via Pixabay](https://pixabay.com/de/photos/sicherung-sicher-strom-elektrizit%C3%A4t-631745/), Pixabay Content License, veröffentlicht am 11. Februar 2015.") <!-- style="width: 550px" -->
 
 </div>
 </section>
@@ -86,7 +86,7 @@ Welche Aufgabe hat eine Sicherung?   🤔
 
 </div>
 <div class="flex-child" style="min-width: 150px">
-![Sicherungen](assets/images/fuses.jpg)<!-- style="width: 250px" -->
+![Mehrere elektrische Sicherungen, darunter eine große 315-Ampere-Sicherung, liegen auf einer reflektierenden Fläche vor schwarzem Hintergrund.](assets/images/fuses.jpg "Elektrische Sicherungen in verschiedenen Größen. Bild von [Foto-Rabe via Pixabay](https://pixabay.com/de/photos/sicherung-sicher-strom-elektrizit%C3%A4t-631745/), Pixabay Content License, veröffentlicht am 11. Februar 2015.")<!-- style="width: 250px" -->
 
 
 <a  href="https://pixabay.com/de/photos/sicherung-sicher-strom-elektrizit%C3%A4t-631745/" target=_blank>Quelle: Rabe-Foto, Pixabay</a>
@@ -111,7 +111,7 @@ Was brauchen Sie als zusätzliche PSA beim Ziehen von NH-Sicherungen?   🤔
 
 </div>
 <div class="flex-child" style="min-width: 150px">
-![ClipArt_Sicherung](assets/images/stromschlag.jpg)<!-- style="width: 150px" -->
+![Blaue Vektorgrafik einer elektrischen Sicherung mit Blitzsymbol und Zugring.](assets/images/stromschlag.jpg "Elektrische Sicherung als blaue Vektorgrafik. Bild von [OpenClipart-Vectors via Pixabay](https://pixabay.com/de/vectors/elektrische-sicherung-sicherung-155785/), Pixabay Content License, veröffentlicht am 21. Oktober 2013.")<!-- style="width: 150px" -->
 
 
 <a  href="https://pixabay.com/de/vectors/elektrische-sicherung-sicherung-155785/" target=_blank>Quelle: OpenClipart-Vectors, Pixabay</a>
@@ -271,7 +271,7 @@ Welche Aussagen zu Reihen- und Parallelschaltungen von Widerständen sind korrek
 </div>
 
 <div class="flex-child" style="min-width: 150px">
-![Symbol Schaltkreis](assets/images/resistor.png)<!-- style="width: 400px" -->
+![Schwarzes Symbol einer elektrischen Widerstands auf weißem Hintergrund.](assets/images/resistor.png "Symbol eines elektrischen Widerstands. Bild von [OpenClipart-Vectors via Pixabay](https://pixabay.com/de/vectors/schaltkreis-symbol-elektronik-146512/), Pixabay Content License, veröffentlicht am 6. Oktober 2013.")<!-- style="width: 400px" -->
 
 
 <a  href="https://pixabay.com/de/vectors/schaltkreis-symbol-elektronik-146512/" target=_blank>Quelle: Pixabay; OpenClipart-Vectors</a>
@@ -479,7 +479,5 @@ _Quelle: generiert durch DALL-E von OpenAI
 
 ## Geschafft ! 👏
 
-![Jubel](assets/images/colorfull_jumping.jpg)<!-- style="width: 700px" -->
-
-_Quelle: Pixabay, geralt_
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
 
